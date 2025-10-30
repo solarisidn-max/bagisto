@@ -1,0 +1,329 @@
+AWSTATS DATA FILE 7.7 (build 20161204)
+# If you remove this file, all statistics for date 202504 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.mov.firmalegal.org.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2001                
+POS_TIME 2684                
+POS_VISITOR 6250                
+POS_DAY 6675                
+POS_DOMAIN 3267                
+POS_LOGIN 3522                
+POS_ROBOT 3677                
+POS_WORMS 3847                
+POS_EMAILSENDER 3978                
+POS_EMAILRECEIVER 4121                
+POS_SESSION 7050                
+POS_SIDER 7256                
+POS_FILETYPES 4256                
+POS_DOWNLOADS 4470                
+POS_OS 4518                
+POS_BROWSER 4638                
+POS_SCREENSIZE 4808                
+POS_UNKNOWNREFERER 4882                
+POS_UNKNOWNREFERERBROWSER 5003                
+POS_ORIGIN 5119                
+POS_SEREFERRALS 5255                
+POS_PAGEREFS 5399                
+POS_SEARCHWORDS 5547                
+POS_KEYWORDS 5699                
+POS_MISC 2348                
+POS_ERRORS 5758                
+POS_CLUSTER 3378                
+POS_SIDER_404 5877                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250504031451 325 107968 17456995851193
+FirstTime 20250405232430
+LastTime 20250429004355
+LastUpdate 20250504043711 325 324 0 0 0
+TotalVisits 21                  
+TotalUnique 9                   
+MonthHostsKnown 0                   
+MonthHostsUnknown 9                   
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+AddToFavourites 0 7 0
+JavascriptDisabled 0 0 0
+DirectorSupport 0 0 0
+QuickTimeSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+JavaEnabled 0 0 0
+PDFSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 4 4 17562 0 0 0
+1 6 6 34265 1 1 398
+2 41 59 2129636 5 5 2967
+3 65 65 501085 0 0 0
+4 5 5 38111 0 0 0
+5 0 0 0 0 0 0
+6 0 0 0 0 0 0
+7 2 2 2076 0 0 0
+8 0 0 0 0 0 0
+9 0 0 0 0 0 0
+10 8 10 2895548 1 4 4068
+11 7 7 20555 0 3 3678
+12 2 2 4626 0 0 0
+13 11 19 998763 1 2 390
+14 0 0 0 0 0 0
+15 12 13 2728717 2 2 780
+16 3 3 22571 0 0 0
+17 0 0 0 0 0 0
+18 0 0 0 0 0 0
+19 9 16 426866 2 5 7672
+20 0 0 0 0 0 0
+21 42 71 7981452 3 5 1238
+22 6 6 35561 0 0 0
+23 6 8 52096 0 1 0
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 3
+pe 221 288 17878106
+us 6 6 8778
+gb 2 2 2606
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 1
+no_user_agent 1 3596 20250429191347 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 8
+html 27 31966 0 0
+jpg 10 10901091 0 0
+webp 12 4655482 0 0
+js 33 717373 0 0
+Unknown 189 1272929 0 0
+svg 7 12299 0 0
+css 17 163329 0 0
+map 1 135021 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 4
+Unknown 2 2
+win10 219 162
+linux 57 49
+ios_iphone 18 16
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 6
+chrome135.0.0.0 95 56
+safari18.4 18 16
+chrome134.0.0.0 118 100
+chrome104.0.0.0 6 6
+chrome108.0.5359.1 57 49
+Unknown 2 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Go-http-client/1.1 20250429004355
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+Go-http-client/1.1 20250429004355
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 36 36
+From1 0 0
+From2 0 0
+From3 0 0
+From4 193 260
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+403 1 1837
+404 6 11034
+302 12 4724
+499 1 0
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 2
+/apple-touch-icon-precomposed.png 3 -
+/apple-touch-icon.png 3 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 9
+38.56.215.27 112 140 3611186 20250411230551
+38.56.214.91 59 90 10908836 20250418110522
+179.6.166.77 50 58 3358084 20250421002601
+212.23.215.242 2 2 2606 20250429004355
+44.203.54.222 2 2 2076 20250408071552
+52.54.71.95 1 1 3590 20250409120051
+184.73.146.41 1 1 1036 20250409120051
+3.238.147.168 1 1 1036 20250408071552
+98.81.54.4 1 1 1040 20250405232430
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 14
+20250405 2 2 2076 2
+20250406 8 15 425830 1
+20250407 100 118 2584981 1
+20250408 2 2 2076 2
+20250409 2 2 4626 2
+20250411 12 22 1026205 2
+20250413 13 13 654879 2
+20250414 7 7 41794 2
+20250416 44 73 7992733 1
+20250418 15 17 2916103 1
+20250419 3 4 2097445 1
+20250420 17 17 123180 2
+20250421 2 2 14956 1
+20250429 2 2 2606 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+30s-2mn 1
+15mn-30mn 1
+0s-30s 11
+1h+ 2
+30mn-1h 3
+5mn-15mn 2
+2mn-5mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 52
+/livewire/update 48 93255 0 0
+/ 27 31966 18 9
+/dashboard/pelicula/mohabbatein 18 103444 0 2
+/dashboard 17 104039 0 0
+/dashboard/series/blue-lock-vs-u-20-japan 15 100999 0 1
+/login 10 21870 0 0
+/admin/episodes 9 150066 0 0
+/admin/episodes/create 9 129144 0 0
+/storage/series/01JR71SR1M29BJDGT4JPRFJTXS.webp 7 3652172 0 0
+/storage/series/01JPB1SSZETZ3HQQ1AYAJC8XMR.webp 5 1003310 0 0
+/user/profile 1 8950 0 0
+/admin/movies/create 1 15423 0 0
+/admin/movies 1 12861 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/21 2 13102 1 1
+/s/blue-lock-vs-u-20-japan/t/3/c/13 1 7524 0 0
+/dashboard/peliculas 3 16229 0 0
+/admin/episodes/21/edit 1 15165 0 0
+/s/solo-leveling/t/2/c/7 1 7468 0 1
+/admin/seasons/create 1 12579 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/16 3 22569 1 0
+/admin/episodes/12/edit 1 15164 0 0
+/livewire/upload-file 2 231 0 0
+/admin 2 20504 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/14 3 20576 0 1
+/s/blue-lock-vs-u-20-japan/t/3/c/11 1 7522 0 0
+/admin/series/blue-lock-vs-u-20-japan/edit 1 14824 0 0
+/admin/episodes/10/edit 1 15159 0 0
+/admin/movies/mohabbatein/edit 1 16422 0 0
+/dashboard/series/tensei-shitara-slime-datta-ken 2 13205 0 0
+/admin/seasons/3/edit 1 13297 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/12 1 7520 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/10 1 7527 0 0
+/livewire/livewire.min.js.map 1 135021 0 0
+/admin/episodes/9/edit 1 15159 0 0
+/admin/episodes/11/edit 1 15161 0 0
+/admin/series 1 16083 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/22 2 12962 0 1
+/dashboard/series/solo-leveling 3 20561 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/15 4 30104 1 2
+/s/blue-lock-vs-u-20-japan/t/3/c/9 3 18644 0 1
+/admin/episodes/22/edit 1 15167 0 0
+/admin/series/create 1 13885 0 0
+/admin/episodes/13/edit 1 15162 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/18 1 7524 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/17 2 15046 0 0
+/s/blue-lock-vs-u-20-japan/t/3/c/19 1 7527 0 0
+/admin/episodes/15/edit 1 15165 0 0
+/admin/seasons 1 15679 0 0
+/s/solo-leveling/t/2/c/8 2 12904 0 1
+/s/blue-lock-vs-u-20-japan/t/3/c/20 2 13114 0 1
+/dashboard/series 2 11271 0 0
+/admin/episodes/14/edit 1 15173 0 0
+END_SIDER

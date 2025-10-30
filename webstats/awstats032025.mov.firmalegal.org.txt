@@ -1,0 +1,298 @@
+AWSTATS DATA FILE 7.7 (build 20161204)
+# If you remove this file, all statistics for date 202503 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.mov.firmalegal.org.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2001                
+POS_TIME 2684                
+POS_VISITOR 6404                
+POS_DAY 6802                
+POS_DOMAIN 3267                
+POS_LOGIN 3521                
+POS_ROBOT 3676                
+POS_WORMS 3846                
+POS_EMAILSENDER 3977                
+POS_EMAILRECEIVER 4120                
+POS_SESSION 7045                
+POS_SIDER 7244                
+POS_FILETYPES 4255                
+POS_DOWNLOADS 4448                
+POS_OS 4496                
+POS_BROWSER 4623                
+POS_SCREENSIZE 4764                
+POS_UNKNOWNREFERER 4838                
+POS_UNKNOWNREFERERBROWSER 5095                
+POS_ORIGIN 5246                
+POS_SEREFERRALS 5382                
+POS_PAGEREFS 5526                
+POS_SEARCHWORDS 5674                
+POS_KEYWORDS 5826                
+POS_MISC 2348                
+POS_ERRORS 5885                
+POS_CLUSTER 3377                
+POS_SIDER_404 6008                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250405232430 334 111412 14862742844096
+FirstTime 20250314165148
+LastTime 20250331155148
+LastUpdate 20250406043827 334 331 0 0 2
+TotalVisits 19                  
+TotalUnique 8                   
+MonthHostsKnown 0                   
+MonthHostsUnknown 8                   
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+AddToFavourites 0 5 0
+PDFSupport 0 0 0
+JavaEnabled 0 0 0
+RealPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+TotalMisc 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+DirectorSupport 0 0 0
+QuickTimeSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 7 11 312502 3 3 7393
+1 0 0 0 0 0 0
+2 0 0 0 0 0 0
+3 0 0 0 0 0 0
+4 0 0 0 1 1 0
+5 1 1 1304 0 0 0
+6 0 0 0 0 0 0
+7 0 0 0 0 0 0
+8 0 0 0 1 1 3596
+9 0 0 0 0 0 0
+10 0 0 0 0 0 0
+11 0 0 0 0 0 0
+12 3 3 3108 0 0 0
+13 2 4 28478 0 1 0
+14 5 5 8125 2 3 748
+15 10 10 32542 4 5 20241
+16 10 16 120044 3 3 1278
+17 23 40 636241 4 4 1584
+18 32 39 553390 4 4 24516
+19 48 90 1540886 10 11 11103
+20 11 17 332815 1 1 390
+21 8 25 547108 1 2 390
+22 28 31 383071 0 0 0
+23 0 0 0 0 0 0
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 3
+pe 185 289 4495031
+tr 2 2 2606
+br 1 1 1977
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 1
+no_user_agent 1 3596 20250330084441 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+js 54 1046010 0 0
+svg 9 12161 0 0
+webp 8 1605296 0 0
+css 33 276255 0 0
+html 29 30270 0 0
+jpg 8 649714 0 0
+Unknown 151 879908 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 4
+Unknown 4 4
+linuxandroid 14 10
+win10 183 106
+ios_iphone 91 68
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 5
+mozilla 2 2
+safari18.3.1 91 68
+chrome59.0.3071.125 1 1
+chrome134.0.0.0 196 115
+Unknown 2 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 3
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20250331151650
+WhatsApp/2.2509.4_W 20250322172038
+WhatsApp/2.23.20.0 20250331141209
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 2
+WhatsApp/2.23.20.0 20250331141209
+WhatsApp/2.2509.4_W 20250322172038
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 33 33
+From1 0 0
+From2 0 0
+From3 0 0
+From4 155 259
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+403 3 25573
+419 4 26468
+302 22 8246
+404 4 7356
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 1
+/storage/series/01JP5XHS0G0KVZW49APX2HJBZ3.webp 4 https://mov.firmalegal.org/dashboard
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 8
+38.56.215.27 110 182 3041927 20250329190732
+179.6.166.77 59 81 1020930 20250331155148
+201.230.169.217 7 13 116525 20250314174508
+181.176.44.124 6 10 310525 20250316003504
+181.66.195.54 3 3 5124 20250331141332
+66.249.85.99 1 1 1977 20250316003505
+185.247.137.174 1 1 1302 20250331151650
+185.247.137.108 1 1 1304 20250331051312
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 8
+20250314 66 105 1484032 3
+20250315 37 57 932144 2
+20250316 7 11 312502 2
+20250318 7 7 25853 1
+20250320 6 8 32622 3
+20250322 30 52 1053359 2
+20250329 20 37 619096 1
+20250331 15 15 40006 5
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+15mn-30mn 2
+30mn-1h 1
+0s-30s 7
+2mn-5mn 3
+5mn-15mn 3
+30s-2mn 3
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 29
+/dashboard 40 208978 1 4
+/ 29 30270 14 6
+/livewire/update 22 39234 0 0
+/login 19 42700 3 3
+/dashboard/series/tensei-shitara-slime-datta-ken 12 79257 0 0
+/dashboard/series/solo-leveling 9 49778 0 0
+/storage/series/01JPB1SSZETZ3HQQ1AYAJC8XMR.webp 8 1605296 0 1
+/s/solo-leveling/t/2/c/7 5 27555 1 1
+/s/tensei-shitara-slime-datta-ken/t/1/c/2 5 28000 0 0
+/admin/series 4 63929 0 0
+/admin/seasons 1 15579 0 0
+/admin/series/create 1 13879 0 0
+/s/tensei-shitara-slime-datta-ken/t/1/c/5 2 11100 0 1
+/s/tensei-shitara-slime-datta-ken/t/1/c/4 2 11234 0 0
+/dashboard/series 2 11064 0 0
+/s/tensei-shitara-slime-datta-ken/t/1/c/3 2 11218 0 0
+/admin/episodes 3 48150 0 0
+/admin/series/tensei-shitara-slime-datta-ken/edit 1 15043 0 0
+/admin/episodes/7/edit 1 15138 0 0
+/admin/seasons/create 1 12541 0 0
+/admin/seasons/2/edit 1 13259 0 0
+/livewire/upload-file 2 179 0 0
+/s/solo-leveling/t/2/c/6 4 22093 0 2
+/admin/episodes/8/edit 1 15151 0 0
+/admin/episodes/create 3 42962 0 0
+/admin/episodes/6/edit 1 15130 0 0
+/admin/series/solo-leveling/edit 1 14694 0 0
+/admin 4 41019 0 0
+/s/solo-leveling/t/2/c/8 2 11044 0 1
+END_SIDER

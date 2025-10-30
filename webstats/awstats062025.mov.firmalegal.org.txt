@@ -1,0 +1,384 @@
+AWSTATS DATA FILE 7.7 (build 20161204)
+# If you remove this file, all statistics for date 202506 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.mov.firmalegal.org.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2001                
+POS_TIME 2685                
+POS_VISITOR 6602                
+POS_DAY 7332                
+POS_DOMAIN 3329                
+POS_LOGIN 3645                
+POS_ROBOT 3800                
+POS_WORMS 3962                
+POS_EMAILSENDER 4093                
+POS_EMAILRECEIVER 4236                
+POS_SESSION 7849                
+POS_SIDER 8055                
+POS_FILETYPES 4371                
+POS_DOWNLOADS 4571                
+POS_OS 4619                
+POS_BROWSER 4769                
+POS_SCREENSIZE 5030                
+POS_UNKNOWNREFERER 5104                
+POS_UNKNOWNREFERERBROWSER 5292                
+POS_ORIGIN 5374                
+POS_SEREFERRALS 5512                
+POS_PAGEREFS 5656                
+POS_SEARCHWORDS 5804                
+POS_KEYWORDS 5956                
+POS_MISC 2348                
+POS_ERRORS 6015                
+POS_CLUSTER 3501                
+POS_SIDER_404 6136                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250701071340 794 264140 14424978619438
+FirstTime 20250601005716
+LastTime 20250628172629
+LastUpdate 20250702043710 794 793 0 0 0
+TotalVisits 43                  
+TotalUnique 16                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 17                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+FlashSupport 0 0 0
+TotalMisc 0 0 0
+RealPlayerSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+AddToFavourites 0 14 0
+PDFSupport 0 0 0
+DirectorSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 152 177 11694515 0 0 0
+1 21 37 11022220 3 3 3040
+2 10 10 65926 0 0 0
+3 25 33 3343536 2 2 760
+4 36 57 10005016 7 10 6536
+5 2 2 2601 0 4 4622
+6 34 64 8436298 3 4 780
+7 1 1 1034 0 0 0
+8 0 0 0 0 0 0
+9 0 0 0 0 0 0
+10 2 2 3936 2 2 748
+11 0 0 0 0 0 0
+12 1 1 1034 0 10 14712
+13 14 46 15622394 1 4 4068
+14 8 20 7762125 1 1 374
+15 1 5 68678 0 0 0
+16 0 0 0 0 0 0
+17 23 26 2817549 4 14 14484
+18 153 184 15281848 6 10 18988
+19 13 29 7839314 2 3 764
+20 29 29 207721 0 0 0
+21 2 2 15208 0 0 0
+22 2 2 13206 0 0 0
+23 4 4 17818 0 0 0
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 8
+pe 519 714 94164940
+us 3 3 3635
+gb 2 2 2601
+bg 2 5 41273
+de 2 2 2601
+br 2 2 3025
+ca 2 2 2601
+fr 1 1 1301
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 1
+robot 4 5178 20250620170353 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 7
+svg 10 20485 0 0
+html 49 51177 0 0
+Unknown 455 2985883 0 0
+js 48 1030902 0 0
+webp 29 9851966 0 0
+css 28 261012 0 0
+jpg 112 80020552 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 6
+Unknown 2 2
+macosx 1 1
+win10 547 392
+linuxandroid 35 22
+ios_iphone 75 58
+linux 71 58
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 10
+chrome136.0.0.0 101 56
+chrome121.0.0.0 1 1
+chrome137.0.0.0 431 340
+safari18.5 75 58
+chrome138.0.0.0 46 17
+chrome89.0.4389.82 2 2
+chrome130.0.0.0 1 1
+chrome59.0.3071.125 7 4
+mozilla 2 2
+chrome108.0.5359.1 65 52
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20250609023204
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 104 105
+From1 4 4
+From2 0 0
+From3 0 0
+From4 425 622
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+302 23 9110
+500 2 13242
+499 2 0
+404 22 42346
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 5
+/ads.txt 4 -
+/apple-touch-icon-120x120.png 2 -
+/apple-touch-icon-120x120-precomposed.png 2 -
+/apple-touch-icon-precomposed.png 7 -
+/apple-touch-icon.png 7 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 17
+38.56.214.91 440 617 80214613 20250626013515
+179.6.166.65 56 64 6700232 20250628172629
+181.176.43.191 13 21 6975162 20250601043709
+181.176.46.222 5 5 24253 20250627015540
+181.176.44.78 5 7 250680 20250603033347
+173.212.240.93 2 2 2601 20250618234952
+104.131.109.111 2 2 2601 20250626055553
+165.22.233.17 2 2 2601 20250612171304
+170.39.218.61 1 1 1301 20250605174940
+66.249.85.71 1 1 1979 20250603033350
+74.125.210.64 0 1 13683 
+5.78.143.248 1 1 1034 20250625074010
+87.236.176.134 1 1 1301 20250608183517
+87.236.176.50 1 1 1300 20250609023204
+66.249.85.70 1 1 1046 20250603033316
+74.125.210.70 1 2 13795 20250603033317
+74.125.210.71 1 2 13795 20250603033317
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 20
+20250601 27 51 15381020 4
+20250602 29 59 8417376 2
+20250603 13 23 3266118 7
+20250604 7 7 21923 2
+20250605 1 1 1301 1
+20250606 1 1 0 1
+20250608 182 208 12287129 2
+20250609 152 162 4415259 4
+20250611 29 33 3310482 5
+20250612 2 2 2601 1
+20250617 6 6 30341 1
+20250618 2 2 2601 1
+20250619 6 22 7808853 1
+20250620 23 55 15689357 2
+20250621 1 1 1966 1
+20250624 5 21 7806841 1
+20250625 1 1 1034 1
+20250626 19 48 15580793 3
+20250627 24 24 176418 2
+20250628 3 4 20564 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 4
+2mn-5mn 5
+30s-2mn 6
+15mn-30mn 1
+30mn-1h 2
+5mn-15mn 1
+0s-30s 24
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 81
+/livewire/update 172 526293 0 0
+/dashboard 53 477058 1 2
+/ 49 51177 32 14
+/admin/episodes 24 406510 0 0
+/login 20 39810 5 5
+/dashboard/series/moises-y-los-diez-mandamientos 20 118492 1 0
+/admin/episodes/create 15 215907 0 0
+/storage/series/01JX8BXYR3E1K8DX1P7V3Q7QD3.webp 14 3752532 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/47 11 63196 0 0
+/dashboard/pelicula/una-travesia-de-amor-chennai-express 10 56935 0 6
+/s/moises-y-los-diez-mandamientos/t/5/c/77 2 11276 0 0
+/admin/episodes/64/edit 1 15139 0 0
+/register 2 4347 0 0
+/admin 4 41055 1 0
+/s/moises-y-los-diez-mandamientos/t/5/c/48 4 26402 0 0
+/dashboard/peliculas 5 33662 0 1
+/s/solo-leveling/t/2/c/7 1 7550 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/68 2 11331 0 0
+/admin/seasons/5/edit 1 13348 0 0
+/dashboard/pelicula/harry-potter-y-el-misterio-del-principe 5 28577 0 2
+/s/moises-y-los-diez-mandamientos/t/5/c/69 1 5669 0 0
+/dashboard/pelicula/mohabbatein 1 5664 0 0
+/dashboard/series/blue-lock 8 50077 0 1
+/dashboard/pelicula/una-pelicula-de-minecraft 3 22911 0 0
+/admin/series 3 49517 0 0
+/dashboard/series/solo-leveling 1 7549 0 0
+/admin/users 1 16364 0 0
+/storage/series/01JPB1SSZETZ3HQQ1AYAJC8XMR.webp 7 1404634 0 2
+/admin/seasons/create 1 12619 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/70 2 11329 0 0
+/admin/users/5/edit 1 14889 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/52 4 24567 0 0
+/admin/episodes/81/edit 1 15134 0 0
+/dashboard/pelicula/odisea 2 11248 0 2
+/admin/movies/harry-potter-y-el-misterio-del-principe/edit 1 16576 0 0
+/admin/episodes/80/edit 1 15147 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/80 1 5665 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/53 3 18964 0 0
+/admin/episodes/69/edit 1 14598 0 0
+/storage/series/01JR71SR1M29BJDGT4JPRFJTXS.webp 8 4694800 0 0
+/admin/movies 1 16131 0 0
+/admin/episodes/71/edit 1 14592 0 0
+/admin/episodes/56/edit 1 15140 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/66 1 5604 0 0
+/s/solo-leveling/t/2/c/8 1 7468 0 1
+/admin/episodes/70/edit 1 14598 0 0
+/dashboard/series 1 5781 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/55 2 13277 0 0
+/admin/seasons 4 63536 0 0
+/admin/movies/create 1 15519 0 0
+/admin/series/moises-y-los-diez-mandamientos/edit 1 14841 0 0
+/admin/episodes/51/edit 1 15131 0 0
+/admin/episodes/68/edit 1 14599 0 0
+/admin/episodes/76/edit 1 15144 0 0
+/s/blue-lock/t/4/c/24 2 11214 0 0
+/livewire/upload-file 2 212 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/49 2 13278 0 0
+/admin/episodes/63/edit 1 15134 0 0
+/clave-denegada/odisea 1 569 1 0
+/dashboard/pelicula/dilwale-dulhania-le-jayenge 5 28741 0 1
+/s/moises-y-los-diez-mandamientos/t/5/c/58 1 5624 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/78 1 5667 0 0
+/admin/episodes/86/edit 1 15143 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/51 4 24627 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/79 1 5667 0 1
+/admin/episodes/66/edit 1 15134 0 0
+/admin/episodes/47/edit 1 15139 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/65 1 5670 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/57 3 20900 1 1
+/s/moises-y-los-diez-mandamientos/t/5/c/71 1 5666 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/67 3 16945 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/56 3 20817 0 1
+/clave-denegada/luen 1 744 1 0
+/dashboard/pelicula/luen 2 14821 0 1
+/clave-denegada/harry-potter-y-el-misterio-del-principe 1 569 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/50 3 18883 0 0
+/s/moises-y-los-diez-mandamientos/t/5/c/54 2 13274 0 1
+/admin/series/create 1 13916 0 0
+/admin/episodes/67/edit 2 29729 0 0
+/dashboard/pelicula/shrek-4-shrek-para-siempre 2 13514 0 1
+/s/solo-leveling/t/2/c/6 1 7550 0 0
+END_SIDER
